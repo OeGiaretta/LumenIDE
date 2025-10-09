@@ -10,7 +10,7 @@ class MainWindow:
         self.master = master
         self.config = config
         self.master.title("LumenIDE")
-        self.theme_manager = ThemeManager("1200x700")
+        self.theme_manager = ThemeManager(self, master, config)
 
         # Gerenciamento de temas
         self.theme_manager = ThemeManager(self.master, self.config)
